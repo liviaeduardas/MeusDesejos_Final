@@ -15,8 +15,6 @@ import com.example.meusdesejos.ui.composables.ProductListPage
 import com.example.meusdesejos.ui.composables.PurchasedPage
 import com.example.meusdesejos.ui.theme.MeusDesejosTheme
 
-// ---------- Activity (única do app) ----------
-
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -24,10 +22,8 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             MeusDesejosTheme {
-                // um único ViewModel compartilhado pelas 3 telas
                 val wishlistViewModel: WishlistViewModel = viewModel()
 
-                // pilha de telas
                 val backStack = remember { mutableStateListOf<Any>(AppRoute.ProductList) }
                 NavDisplay(
                     backStack = backStack,
@@ -75,7 +71,6 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-// Rotas (telas) do app
 sealed class AppRoute {
     data object ProductList : AppRoute()
     data class ProductDetail(val id: String) : AppRoute()

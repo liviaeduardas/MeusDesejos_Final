@@ -13,15 +13,11 @@ import com.example.meusdesejos.models.SuccessState
 import com.example.meusdesejos.models.SuspendState
 import kotlinx.coroutines.launch
 
-// O ViewModel guarda o estado das telas e responde às ações do usuário.
-// Ele sobrevive a rotações de tela, então a lista não é baixada de novo à toa.
 class WishlistViewModel : ViewModel() {
 
-    // estado da lista de produtos: carregando, erro ou sucesso
     var productsState by mutableStateOf<SuspendState<List<Product>>>(LoadingState())
         private set
 
-    // ids dos produtos que o usuário marcou como comprados
     var purchasedIds by mutableStateOf<Set<String>>(emptySet())
         private set
 
@@ -29,7 +25,6 @@ class WishlistViewModel : ViewModel() {
         loadProducts()
     }
 
-    // Operação assíncrona: baixa os produtos da API usando uma coroutine
     fun loadProducts() {
         viewModelScope.launch {
             productsState = LoadingState()
@@ -41,7 +36,6 @@ class WishlistViewModel : ViewModel() {
         }
     }
 
-    // ação do usuário: marcar um produto como comprado
     fun markAsPurchased(productId: String) {
         purchasedIds = purchasedIds + productId
     }
