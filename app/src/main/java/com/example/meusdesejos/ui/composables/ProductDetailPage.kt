@@ -45,6 +45,7 @@ fun ProductDetailPage(
 ) {
     val product = viewModel.findProduct(productId)
     val isPurchased = viewModel.isPurchased(productId)
+    val scrollState = rememberScrollState()
 
     Scaffold(
         modifier = Modifier.fillMaxSize(),
@@ -73,7 +74,8 @@ fun ProductDetailPage(
                 Modifier
                     .fillMaxSize()
                     .padding(innerPadding)
-                    .verticalScroll(rememberScrollState())
+                    .verticalScrollbar(scrollState)
+                    .verticalScroll(scrollState)
                     .padding(16.dp)
             ) {
                 ProductImage(

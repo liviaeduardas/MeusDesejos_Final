@@ -39,6 +39,7 @@ import com.example.meusdesejos.models.ErrorState
 import com.example.meusdesejos.models.LoadingState
 import com.example.meusdesejos.models.Product
 import com.example.meusdesejos.models.SuccessState
+import androidx.compose.foundation.lazy.rememberLazyListState
 
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -50,6 +51,7 @@ fun ProductListPage(
 ) {
     val state = viewModel.productsState
     val isLoading = state is LoadingState
+    val listState = rememberLazyListState()
 
     Scaffold(
         modifier = Modifier.fillMaxSize(),
@@ -112,9 +114,11 @@ fun ProductListPage(
                     }
                 } else {
                     LazyColumn(
-                        Modifier
+                        state = listState,
+                        modifier = Modifier
                             .fillMaxSize()
                             .padding(innerPadding)
+                            .verticalScrollbar(listState)
                     ) {
                         items(state.data, key = { it.id }) { product ->
                             ProductListTile(

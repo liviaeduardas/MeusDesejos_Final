@@ -20,6 +20,7 @@ import androidx.compose.ui.unit.dp
 import com.example.meusdesejos.WishlistViewModel
 import com.example.meusdesejos.formatPrice
 import com.example.meusdesejos.models.Product
+import androidx.compose.foundation.lazy.rememberLazyListState
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -30,6 +31,7 @@ fun PurchasedPage(
 ) {
     val purchased = viewModel.purchasedProducts()
     val totalInCents = purchased.sumOf { it.priceInCents }
+    val listState = rememberLazyListState()
 
     Scaffold(
         modifier = Modifier.fillMaxSize(),
@@ -59,9 +61,11 @@ fun PurchasedPage(
             }
         } else {
             LazyColumn(
-                Modifier
+                state = listState,
+                modifier = Modifier
                     .fillMaxSize()
                     .padding(innerPadding)
+                    .verticalScrollbar(listState)
             ) {
                 item {
                     Text(
