@@ -1,3 +1,4 @@
+Lívia Silveira - 8436461
 Meus Desejos
 
 Aplicativo Android feito com Jetpack Compose. Ele busca produtos de uma API pública, mostra os detalhes de cada um e permite marcar os itens que já foram comprados.
