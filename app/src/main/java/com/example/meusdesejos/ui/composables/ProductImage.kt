@@ -12,8 +12,6 @@ import androidx.compose.ui.graphics.ColorMatrix
 import androidx.compose.ui.layout.ContentScale
 import coil3.compose.AsyncImage
 
-// Foto do produto. A URL é opcional (String?): sem URL, mostramos um quadro "Sem foto".
-// Se o item foi comprado, a foto fica em preto e branco.
 @Composable
 fun ProductImage(imageUrl: String?, isPurchased: Boolean, modifier: Modifier = Modifier) {
     if (imageUrl == null) {

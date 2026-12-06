@@ -36,7 +36,6 @@ import com.example.meusdesejos.ui.theme.GrayLight
 import com.example.meusdesejos.ui.theme.GreenDark
 import com.example.meusdesejos.ui.theme.GreenLight
 
-// ---------- Tela 2: detalhes do produto ----------
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun ProductDetailPage(
@@ -89,7 +88,6 @@ fun ProductDetailPage(
 
                 ElevatedCard(Modifier.fillMaxWidth()) {
                     Column(Modifier.padding(16.dp)) {
-                        // campos opcionais: só aparecem quando existem (não são nulos)
                         product.brand?.let { brand ->
                             Badge { Text(brand) }
                             Spacer(Modifier.height(8.dp))
@@ -135,7 +133,6 @@ fun ProductDetailPage(
                 }
                 Spacer(Modifier.height(16.dp))
 
-                // Status do desejo + botão de ação
                 ElevatedCard(Modifier.fillMaxWidth()) {
                     Column(Modifier.padding(16.dp)) {
                         Row(

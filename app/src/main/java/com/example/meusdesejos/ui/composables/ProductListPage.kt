@@ -40,7 +40,7 @@ import com.example.meusdesejos.models.LoadingState
 import com.example.meusdesejos.models.Product
 import com.example.meusdesejos.models.SuccessState
 
-// ---------- Tela 1: carrega, mostra erro, lista vazia ou a lista ----------
+
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun ProductListPage(
@@ -60,7 +60,7 @@ fun ProductListPage(
                     TextButton(onClick = onPurchasedClick) {
                         Text("Comprados (${viewModel.purchasedIds.size})")
                     }
-                    // só deixa atualizar se NÃO estiver carregando
+
                     TextButton(
                         enabled = !isLoading,
                         onClick = { viewModel.loadProducts() }
@@ -72,7 +72,6 @@ fun ProductListPage(
         }
     ) { innerPadding ->
         when (state) {
-            // estado de erro: mensagem + botão para tentar de novo
             is ErrorState -> {
                 Column(
                     Modifier
@@ -90,7 +89,6 @@ fun ProductListPage(
                 }
             }
 
-            // estado de carregamento: bolinha girando
             is LoadingState -> {
                 Box(
                     Modifier
@@ -103,7 +101,6 @@ fun ProductListPage(
             }
 
             is SuccessState -> {
-                // lista vazia
                 if (state.data.isEmpty()) {
                     Box(
                         Modifier
@@ -133,8 +130,6 @@ fun ProductListPage(
     }
 }
 
-// ---------- Item da lista ----------
-// Se o produto foi comprado: nome riscado, foto em preto e branco e card apagado.
 @Composable
 fun ProductListTile(product: Product, isPurchased: Boolean, onClick: () -> Unit) {
     ElevatedCard(
@@ -164,7 +159,6 @@ fun ProductListTile(product: Product, isPurchased: Boolean, onClick: () -> Unit)
                     textDecoration = if (isPurchased) TextDecoration.LineThrough else TextDecoration.None,
                     maxLines = 2
                 )
-                // marca é opcional (String?)
                 product.brand?.let { brand ->
                     Text(brand, style = MaterialTheme.typography.labelMedium)
                 }

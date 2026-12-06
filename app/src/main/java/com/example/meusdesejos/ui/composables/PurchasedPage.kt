@@ -21,7 +21,6 @@ import com.example.meusdesejos.WishlistViewModel
 import com.example.meusdesejos.formatPrice
 import com.example.meusdesejos.models.Product
 
-// ---------- Tela 3: itens comprados ----------
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun PurchasedPage(
@@ -45,7 +44,6 @@ fun PurchasedPage(
             )
         }
     ) { innerPadding ->
-        // lista vazia: ainda não comprou nada
         if (purchased.isEmpty()) {
             Box(
                 Modifier
