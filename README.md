@@ -11,10 +11,15 @@ Como executar o projeto
 
 Versões usadas
 Android Studio	Quail 3 = 2026.1.3
+
 Gradle = 9.5.0
+
 Android Gradle Plugin = 9.3.3
+
 Kotlin = 2.2.10
+
 JDK = 25 
+
 compileSdk / minSdk	37 / 33 (Android 13)
 
 As versões das bibliotecas ficam em gradle/libs.versions.toml.
