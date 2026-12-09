@@ -47,9 +47,3 @@ O emulador também precisa de internet, porque o app busca os produtos e as foto
 
 O app usa a API pública DummyJSON (https://dummyjson.com/products?limit=20). Ela não precisa de chave nem de cadastro, então o projeto não tem .env, senhas ou chaves.
 
-Bibliotecas
-Jetpack Compose e Material 3: criam toda a interface, sem layouts XML.
-Navigation 3: faz a navegação entre as três telas em uma única Activity.
-Lifecycle ViewModel: guarda o estado das telas e as ações do usuário.
-kotlinx.serialization: converte o JSON da API em data class.
-Coil: carrega as fotos dos produtos a partir da internet.
