@@ -15,9 +15,7 @@ Detalhes do Produto: mostra preço, categoria, disponibilidade e descrição, e 
 Itens Comprados: lista os produtos comprados e o total gasto.
 
 
-#Como executar o projeto
-
-#Versões usadas
+# Versões usadas
 
 Android Studio	Quail 3 = 2026.1.3
 
@@ -34,7 +32,7 @@ compileSdk / minSdk	37 / 33 (Android 13)
 As versões das bibliotecas ficam em gradle/libs.versions.toml.
 
 
-#Passo a passo
+# Passo a passo
 
 Clone o repositório: git clone https://github.com/liviaeduardas/APP_Desejos.git
 No Android Studio, vá em File > Open e escolha a pasta APP_Desejos (a raiz do repositório, que contém settings.gradle.kts, gradlew e a pasta app/).
@@ -45,7 +43,7 @@ Clique em Run.
 O emulador também precisa de internet, porque o app busca os produtos e as fotos online.
 
 
-#API e chaves
+# API e chaves
 
 O app usa a API pública DummyJSON (https://dummyjson.com/products?limit=20). Ela não precisa de chave nem de cadastro, então o projeto não tem .env, senhas ou chaves.
 
