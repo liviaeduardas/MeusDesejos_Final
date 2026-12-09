@@ -1,4 +1,4 @@
-package com.example.meusdesejos.ui.composables
+package com.livia.meusdesejos.ui.composables
 
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
@@ -17,9 +17,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
-import com.example.meusdesejos.WishlistViewModel
-import com.example.meusdesejos.formatPrice
-import com.example.meusdesejos.models.Product
+import com.livia.meusdesejos.WishlistViewModel
+import com.livia.meusdesejos.formatPrice
+import com.livia.meusdesejos.models.Product
 import androidx.compose.foundation.lazy.rememberLazyListState
 
 @OptIn(ExperimentalMaterial3Api::class)

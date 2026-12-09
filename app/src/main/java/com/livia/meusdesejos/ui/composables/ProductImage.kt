@@ -1,4 +1,4 @@
-package com.example.meusdesejos.ui.composables
+package com.livia.meusdesejos.ui.composables
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box

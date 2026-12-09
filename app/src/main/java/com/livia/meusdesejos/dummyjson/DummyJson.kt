@@ -1,6 +1,6 @@
-package com.example.meusdesejos.dummyjson
+package com.livia.meusdesejos.dummyjson
 
-import com.example.meusdesejos.models.Product
+import com.livia.meusdesejos.models.Product
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.Serializable

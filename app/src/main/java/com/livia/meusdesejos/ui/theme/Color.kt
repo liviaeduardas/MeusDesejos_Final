@@ -1,4 +1,4 @@
-package com.example.meusdesejos.ui.theme
+package com.livia.meusdesejos.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

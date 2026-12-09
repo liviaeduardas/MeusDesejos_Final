@@ -1,4 +1,4 @@
-package com.example.meusdesejos.ui.composables
+package com.livia.meusdesejos.ui.composables
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -29,12 +29,12 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.unit.dp
-import com.example.meusdesejos.WishlistViewModel
-import com.example.meusdesejos.formatPrice
-import com.example.meusdesejos.ui.theme.GrayDark
-import com.example.meusdesejos.ui.theme.GrayLight
-import com.example.meusdesejos.ui.theme.GreenDark
-import com.example.meusdesejos.ui.theme.GreenLight
+import com.livia.meusdesejos.WishlistViewModel
+import com.livia.meusdesejos.formatPrice
+import com.livia.meusdesejos.ui.theme.GrayDark
+import com.livia.meusdesejos.ui.theme.GrayLight
+import com.livia.meusdesejos.ui.theme.GreenDark
+import com.livia.meusdesejos.ui.theme.GreenLight
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.meusdesejos"
+    namespace = "com.livia.meusdesejos"
     compileSdk {
         version = release(37)
     }

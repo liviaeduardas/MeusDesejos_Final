@@ -1,4 +1,4 @@
-package com.example.meusdesejos
+package com.livia.meusdesejos
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -10,10 +10,10 @@ import androidx.compose.runtime.remember
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation3.runtime.NavEntry
 import androidx.navigation3.ui.NavDisplay
-import com.example.meusdesejos.ui.composables.ProductDetailPage
-import com.example.meusdesejos.ui.composables.ProductListPage
-import com.example.meusdesejos.ui.composables.PurchasedPage
-import com.example.meusdesejos.ui.theme.MeusDesejosTheme
+import com.livia.meusdesejos.ui.composables.ProductDetailPage
+import com.livia.meusdesejos.ui.composables.ProductListPage
+import com.livia.meusdesejos.ui.composables.PurchasedPage
+import com.livia.meusdesejos.ui.theme.MeusDesejosTheme
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {

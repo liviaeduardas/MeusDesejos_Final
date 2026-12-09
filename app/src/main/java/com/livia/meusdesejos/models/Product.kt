@@ -1,4 +1,4 @@
-package com.example.meusdesejos.models
+package com.livia.meusdesejos.models
 
 data class Product(
     val id: String,

@@ -1,16 +1,16 @@
-package com.example.meusdesejos
+package com.livia.meusdesejos
 
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.example.meusdesejos.dummyjson.DummyJson
-import com.example.meusdesejos.models.ErrorState
-import com.example.meusdesejos.models.LoadingState
-import com.example.meusdesejos.models.Product
-import com.example.meusdesejos.models.SuccessState
-import com.example.meusdesejos.models.SuspendState
+import com.livia.meusdesejos.dummyjson.DummyJson
+import com.livia.meusdesejos.models.ErrorState
+import com.livia.meusdesejos.models.LoadingState
+import com.livia.meusdesejos.models.Product
+import com.livia.meusdesejos.models.SuccessState
+import com.livia.meusdesejos.models.SuspendState
 import kotlinx.coroutines.launch
 
 class WishlistViewModel : ViewModel() {

@@ -1,4 +1,4 @@
-package com.example.meusdesejos.ui.composables
+package com.livia.meusdesejos.ui.composables
 
 import androidx.compose.foundation.ScrollState
 import androidx.compose.foundation.lazy.LazyListState
@@ -39,7 +39,7 @@ fun Modifier.verticalScrollbar(
     width: Dp = 4.dp
 ): Modifier = drawWithContent {
     drawContent()
-   
+
     if (state.maxValue > 0) {
         val barWidth = width.toPx()
         val viewportHeight = size.height

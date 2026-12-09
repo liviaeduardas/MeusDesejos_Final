@@ -1,4 +1,4 @@
-package com.example.meusdesejos.ui.composables
+package com.livia.meusdesejos.ui.composables
 
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -33,12 +33,12 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.unit.dp
-import com.example.meusdesejos.WishlistViewModel
-import com.example.meusdesejos.formatPrice
-import com.example.meusdesejos.models.ErrorState
-import com.example.meusdesejos.models.LoadingState
-import com.example.meusdesejos.models.Product
-import com.example.meusdesejos.models.SuccessState
+import com.livia.meusdesejos.WishlistViewModel
+import com.livia.meusdesejos.formatPrice
+import com.livia.meusdesejos.models.ErrorState
+import com.livia.meusdesejos.models.LoadingState
+import com.livia.meusdesejos.models.Product
+import com.livia.meusdesejos.models.SuccessState
 import androidx.compose.foundation.lazy.rememberLazyListState
 
 
